@@ -24,6 +24,8 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm run build
+      - name: Require this site's counter before publishing
+        run: node -e "require('node:assert/strict').match(require('node:fs').readFileSync('dist/metrika.js','utf8'), /var id = [1-9][0-9]+;/)"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -4,10 +4,10 @@
 
 ## Публикация
 
-- Домен: https://vershina026.ru/
+- Домен: https://chisto26.ru/
 - Репозиторий: https://github.com/radzun9080002222-ship-it/vershina026
-- Публикация: Yandex Cloud Object Storage, workflow deploy-yandex-cloud.yml из ветки `main`.
-- CNAME, canonical, Open Graph, robots.txt и sitemap настроены на `vershina026.ru`.
+- Публикация: GitHub Pages, workflow deploy-pages.yml из ветки `main`.
+- CNAME, canonical, Open Graph, robots.txt и sitemap настроены на `chisto26.ru`.
 - Текущее состояние DNS/SSL/аналитики — в начале MEMORY.md. Пока финальная проверка не завершена, рекламную готовность не считать подтверждённой.
 
 ## Запуск
@@ -26,4 +26,4 @@ pnpm run build
 - `source-assets/images/stavropol/` — исходные PNG городских изображений.
 - `MEMORY.md` — принятые решения и правила продолжения работы.
 
-Телефон, MAX, Telegram и WhatsApp общие с брендом «Вершина». Для Ставрополя нужны отдельные рекламный кабинет, счётчик Метрики и сайт в Яндекс Вебмастере; чужие счётчики и verification-файлы не используются. До настройки bucket-scoped deployer и собственных Secrets Cloud workflow запускается только вручную. Не запускать рекламу до финальной проверки.
+Телефон, MAX, Telegram и WhatsApp общие с брендом «Вершина». Для Ставрополя нужны отдельные рекламный кабинет, счётчик Метрики и сайт в Яндекс Вебмастере; чужие счётчики и verification-файлы не используются. Не запускать рекламу до финальной проверки.
