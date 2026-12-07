@@ -1,18 +1,21 @@
-import { Phone } from "lucide-react";
+import { Phone, TreePine } from "lucide-react";
 import { PHONE_HREF } from "../data";
 import Messengers from "./Messengers";
 import MonthlyCleaningBadge from "./MonthlyCleaningBadge";
 
 export default function Hero() {
   return (
-    <section id="top" className="winter-cover bg-white pt-[72px]">
-      <div className="container-x">
-        <div className="winter-folio" aria-hidden="true"><span>Вершина / Чисто</span><span>Ставрополь · Зима</span></div>
+    <section id="top" className="winter-cover pt-[72px]">
+      <img className="winter-lights" src="/images/stavropol-winter-lights.svg" alt="" width={1000} height={94} />
+      <img className="winter-sprig" src="/images/holiday-fir-ornament.webp" alt="" width={660} height={330} decoding="async" />
+      <div className="container-x winter-container">
         <div className="winter-spread">
           <div className="winter-story">
-            <p className="winter-rubric"><span aria-hidden="true">✧</span> Новогодняя уборка в Ставрополе</p>
-            <h1 className="winter-title">Дом готов<br /><em>к празднику.</em></h1>
-            <p className="winter-intro">Вам — наряжать ёлку и встречать гостей. Нам — вымыть окна, освежить комнаты и подготовить дом к Новому году.</p>
+            <p className="winter-brand">Вершина</p>
+            <p className="winter-rubric">Уборка к Новому году <TreePine size={22} aria-hidden="true" /></p>
+            <h1 className="winter-title">Чисто<span>.</span><br /><em>в Ставрополе</em></h1>
+            <p className="winter-note">К праздникам — чистота, уют и готовый дом к встрече гостей!</p>
+            <p className="winter-intro"><strong>Праздник — вам. Уборка — нам.</strong> Подготовим квартиру к Новому году, чтобы у вас осталось больше времени на близких.</p>
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
               <a href={PHONE_HREF} className="btn-primary">Позвонить <Phone size={16} aria-hidden="true" /></a>
               <a href="#calc" className="winter-calc">Рассчитать стоимость <span aria-hidden="true">↗</span></a>
@@ -21,8 +24,16 @@ export default function Hero() {
           </div>
           <figure className="winter-postcard">
             <div className="winter-print">
-              <img src="/images/hero-stavropol-new-year.webp" alt="Чистая гостиная с ёлкой и видом на Тифлисские ворота в Ставрополе" width={1122} height={1402} className="winter-photo" fetchPriority="high" />
-              <img src="/images/holiday-fir-ornament.webp" alt="" width={660} height={330} className="winter-sprig" decoding="async" />
+              <img
+                src="/images/hero-stavropol-new-year.webp"
+                srcSet="/images/hero-stavropol-new-year-560.webp 560w, /images/hero-stavropol-new-year-840.webp 840w, /images/hero-stavropol-new-year.webp 1122w"
+                sizes="(min-width: 1440px) 656px, (min-width: 900px) calc(48vw - 54px), (min-width: 768px) calc(100vw - 64px), calc(100vw - 40px)"
+                alt="Чистая гостиная с ёлкой и видом на Тифлисские ворота в Ставрополе"
+                width={1122}
+                height={1402}
+                className="winter-photo"
+                fetchPriority="high"
+              />
               <MonthlyCleaningBadge />
             </div>
             <figcaption>Ставрополь <span aria-hidden="true">/</span> Тифлисские ворота</figcaption>
