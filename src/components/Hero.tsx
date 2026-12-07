@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section id="top" className="winter-cover pt-[72px]">
       <img className="winter-lights" src="/images/stavropol-winter-lights.svg" alt="" width={1000} height={94} />
-      <img className="winter-sprig" src="/images/holiday-fir-ornament.webp" alt="" width={660} height={330} decoding="async" />
+      <img className="winter-sprig" src="/images/stavropol-festive-sprig.webp" alt="" width={600} height={334} decoding="async" />
       <div className="container-x winter-container">
         <div className="winter-spread">
           <div className="winter-story">
@@ -25,12 +25,12 @@ export default function Hero() {
           <figure className="winter-postcard">
             <div className="winter-print">
               <img
-                src="/images/hero-stavropol-new-year.webp"
-                srcSet="/images/hero-stavropol-new-year-560.webp 560w, /images/hero-stavropol-new-year-840.webp 840w, /images/hero-stavropol-new-year.webp 1122w"
+                src="/images/stavropol-festive-living-room-1120.webp"
+                srcSet="/images/stavropol-festive-living-room-560.webp 560w, /images/stavropol-festive-living-room-840.webp 840w, /images/stavropol-festive-living-room-1120.webp 1120w"
                 sizes="(min-width: 1440px) 656px, (min-width: 900px) calc(48vw - 54px), (min-width: 768px) calc(100vw - 64px), calc(100vw - 40px)"
-                alt="Чистая гостиная с ёлкой и видом на Тифлисские ворота в Ставрополе"
-                width={1122}
-                height={1402}
+                alt="Новогодняя гостиная со свечами и ёлкой, за окном — Тифлисские ворота в Ставрополе"
+                width={1120}
+                height={1344}
                 className="winter-photo"
                 fetchPriority="high"
               />

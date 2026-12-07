@@ -1,5 +1,18 @@
 # MEMORY.md
 
+## 07.12.2026 — новый hero-кадр по референсу владельца
+
+- Правое фото пересобрано по референсу в ImageGen: тёплая прибранная гостиная со свечами и ёлкой, заснеженный Ставрополь и Тифлисские ворота в окне. Отдельная еловая ветка с бордовой лентой и двумя шарами; плашка без иконки подарка. Статистика остаётся живой, не вшита в фото.
+- WebP 560/840/1120 px: 62 450 / 125 522 / 185 202 байта; прозрачная ветка 72 898 байт. Кнопки, контакты, цены, калькулятор и Метрика без изменений.
+
+<details><summary>Промпты ImageGen</summary>
+
+Фото: Use case: compositing. Asset type: a standalone photorealistic hero photograph, vertical 5:6, for the right column of an existing website. Input 1 is target and reference: reconstruct ONLY the living-room photograph in the right-hand rounded rectangle of the supplied screenshot; make it a clean edge-to-edge rectangular photo. Preserve the reference's near-exact composition, warm amber lighting and deep cobalt winter dusk. Tidy cream linen sofa on the left with cream chunky knitted throw and one tartan burgundy and green cushion; warm oak shelving with small lanterns left; broad picture window center, dark blue snowy Stavropol and the recognizable softly lit single-arch Tiflis Gate behind it, at the same scale and position as the reference; lit evergreen garland and discreet candle lanterns on the windowsill; full-size fir on the right, with warm white lights, traditional gold and wine-red ornaments and a few neatly wrapped presents below; round oak coffee table foreground right with clean ceramic mugs, gingerbread stars and glowing pierced golden candle lanterns. The same familiar real, impeccably clean home, rich and cozy, no plastic CGI or overexposed highlights. Reconstruct the sofa and rug where the site statistic badge covered them. Main composition should also work with slight top/bottom crop on mobile. Do not reproduce any website UI, text, logo, badge, border, outer decorative boughs, graphic icons, watermark, or rounded corners. No people. Output the photo only, not a mockup.
+
+Декор: Use case: background-extraction. Asset type: one separate photorealistic transparent PNG ornament for top of website hero. Input 1 is reference: recreate just the evergreen branch composition between the left text column and right photo near the TOP CENTER of the screenshot, not the corner branches. Wide horizontal natural spruce spray, finest needles, a few warm tiny LEDs, large deep burgundy velvet bow with subtle aged gold edges toward right, two hanging baubles only: ribbed dark forest green glass and soft glowing champagne-gold textured glass. Needles extend to the left, right side ends around the ribbon and two hanging baubles. Overall bounding aspect ratio approximately 1.8:1; no clipping or touching image edges, no huge blank areas, preserve subtle threads. True transparent background and between fir needles, no halo, no paper, no house, no UI, no lettering, no icons, no presents, no other composition. Show the complete bough only. Reference directs composition and colors; preserve photo-real material and warm lights.
+
+</details>
+
 ## 07.12.2026 — новогодний экран по макету владельца
 
 - Тёплый фон только на первом экране chisto26.ru, еловая ветка и лёгкая SVG-гирлянда, заголовок «Чисто. в Ставрополе», плашка без иконки подарка. Сохранены фото, живая статистика, контакты, тарифы и Метрика.
