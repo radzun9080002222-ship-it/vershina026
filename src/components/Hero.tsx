@@ -1,4 +1,4 @@
-import { Phone, Sparkles } from "lucide-react";
+import { Phone } from "lucide-react";
 import { PHONE_HREF } from "../data";
 import Messengers from "./Messengers";
 import MonthlyCleaningBadge from "./MonthlyCleaningBadge";
@@ -8,16 +8,15 @@ export default function Hero() {
     <section id="top" className="relative overflow-hidden bg-white pt-[72px]">
       <div className="container-x relative grid items-center gap-8 py-9 md:py-16 lg:grid-cols-[1.1fr_1fr]">
         <div className="relative min-w-0">
-          <div className="new-year-ornaments pointer-events-none absolute right-0 top-0" aria-hidden="true">
-            <i /><i /><i />
-          </div>
-          <div className="mb-4 flex items-center gap-3">
-            <span className="h-px w-7 bg-emerald/40" />
-            <span className="text-sm font-bold uppercase tracking-widest2 text-emerald">Вершина</span>
-            <span className="h-px w-7 bg-emerald/40" />
-          </div>
-          <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#c6a363]/45 bg-[#fff9ed] px-3 py-1.5 text-xs font-semibold tracking-wide text-[#715225]">
-            <Sparkles size={14} aria-hidden="true" /> Уборка к Новому году
+          <div className="relative mb-3 min-h-[78px] pt-2 md:mb-5 lg:min-h-[110px] lg:pt-4">
+            <img src="/images/holiday-fir-ornament.webp" alt="" width={660} height={330}
+              className="pointer-events-none absolute right-0 top-0 h-auto w-[min(42%,146px)] lg:top-[-24px] lg:w-[min(55%,270px)]"
+              decoding="async" />
+            <div className="relative w-max max-w-[55%]">
+              <span className="text-xs font-bold uppercase tracking-widest2 text-emerald md:text-sm">Вершина</span>
+              <span className="mt-2 block h-px w-9 bg-[#b2945d]" />
+              <p className="mt-2 text-xs font-semibold tracking-wide text-[#775d34] md:text-sm">Уборка к Новому году</p>
+            </div>
           </div>
           <h1 className="text-[17vw] font-bold leading-[0.95] tracking-tight text-graphite md:text-[110px]">
             Чисто<span className="text-emerald">.</span>
@@ -55,7 +54,6 @@ export default function Hero() {
         </div>
         <div className="new-year-frame relative">
           <img src="/images/hero-stavropol-new-year.webp" alt="Чистая квартира с новогодней ёлкой и видом на Тифлисские ворота в зимнем Ставрополе" width={1122} height={1402} className="aspect-[4/5] w-full rounded-3xl object-cover" fetchPriority="high" />
-          <span className="absolute right-4 top-4 rounded-full bg-[#14291f]/90 px-3 py-1.5 text-xs font-semibold text-[#ffe9c3]">Зимний Ставрополь</span>
           <MonthlyCleaningBadge />
         </div>
       </div>

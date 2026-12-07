@@ -2,33 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-.new-year-ornaments {
-  display: flex;
-  align-items: flex-start;
-  gap: clamp(.35rem, 1.2vw, .8rem);
-}
-.new-year-ornaments i {
-  display: block;
-  width: clamp(.7rem, 1.8vw, 1.45rem);
-  aspect-ratio: 1;
-  margin-top: var(--cord);
-  position: relative;
-  border-radius: 50%;
-  background: radial-gradient(circle at 32% 26%, #fffa 0%, transparent 42%), var(--bauble);
-  box-shadow: inset 0 0 0 1px #0001;
-}
-.new-year-ornaments i::before {
-  content: "";
-  position: absolute;
-  width: 1px;
-  height: var(--cord);
-  bottom: 100%;
-  left: 50%;
-  background: #c4a975;
-}
-.new-year-ornaments i:nth-child(1) { --cord: 1rem; --bauble: #c99d56; }
-.new-year-ornaments i:nth-child(2) { --cord: 2rem; --bauble: #217f70; }
-.new-year-ornaments i:nth-child(3) { --cord: .7rem; --bauble: #ab6370; }
 .new-year-frame {
   border-radius: 1.5rem;
   outline: 1px solid #c6a36355;
