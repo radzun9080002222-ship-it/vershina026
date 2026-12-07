@@ -1,5 +1,18 @@
 # MEMORY.md
 
+## 07.12.2026 — гирлянда и нижняя хвоя
+
+- По правке владельца полностью убрана золотистая плашка «К праздникам…». Гирлянда заменена по референсу, добавлена лёгкая хвоя в два нижних угла. Hero-фото, плитка статистики, цены, контакты и Метрика сохранены.
+- Встроенный ImageGen, прозрачные WebP: `public/images/stavropol-festive-lights.webp` (55 566 байт), `public/images/stavropol-festive-corner.webp` (28 790 байт, один файл для двух углов).
+
+<details><summary>Промпты ImageGen</summary>
+
+Гирлянда: Use case: background-extraction. Asset: one decorative strip on a genuinely transparent background. Input image is the placement and material reference. Isolate/recreate ONLY the slender warm-white fairy-light wire crossing the top margin of the reference from the left edge to about 70% page width. Naturally hanging asymmetric loose golden copper wire, asymmetrical long shallow drapes, individual little warm-ivory glass drop bulbs loosely alternating upright and dangling, distinct tiny copper sockets, soft and subtle golden glow halos like in the reference. At left the strand makes a deeper sag, rises and bends once, then shallower and calmer toward the right, no symmetrical identical waves. Use an extremely wide thin horizontal composition, about 12:1 for the visible content (transparent margins as necessary). Keep the wire unbroken even where it was behind the reference pine branch. No text, logo, page interface, ground or background, evergreen, needles, bows, gift boxes, snow, frame, extra scattered lights, or other objects. Photorealistic glass bulbs and a very fine wire, not vector illustration.
+
+Веточка: Use case: background-extraction. Generate a single isolated decorative foreground bough for the bottom RIGHT corner of a luxury winter cleaning website. Reference screenshot: use ONLY the bokeh pine corner in the lower right, not the top branch, not the room. Very shallow focus: natural soft-focus dark green fir sprigs coming in from the lower right, angled upward-right to lower-left, alpine fir with a few subtly glowing warm amber fairy lights and very subtle frosted tips, bristles soften outward. Composition wide 2:1, tapered on left with some empty transparent margin above. Fully transparent alpha background and edge falloff; transparent everywhere outside branch/light halos, no backdrop, nothing else. No text, logo, interface, ribbons, red balls, presents, snowflakes, extra strands, or frames.
+
+</details>
+
 ## 07.12.2026 — новый hero-кадр по референсу владельца
 
 - Правое фото пересобрано по референсу в ImageGen: тёплая прибранная гостиная со свечами и ёлкой, заснеженный Ставрополь и Тифлисские ворота в окне. Отдельная еловая ветка с бордовой лентой и двумя шарами; плашка без иконки подарка. Статистика остаётся живой, не вшита в фото.
