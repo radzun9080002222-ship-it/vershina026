@@ -10,6 +10,7 @@
 }
 .winter-cover .winter-container { position:relative; max-width:1440px; }
 .winter-lights { position:absolute; top:49px; left:0; width:74%; min-width:570px; height:76px; z-index:-1; pointer-events:none; }
+.winter-lights-right { display:none; }
 .winter-cover::before, .winter-cover::after {
   content:""; position:absolute; z-index:1; pointer-events:none;
   background:url("/images/stavropol-festive-corner.webp") right bottom / contain no-repeat;
@@ -42,7 +43,9 @@
 .winter-details dd { margin-top:.2rem; color:#506057; font-size:.72rem; }
 @media(min-width:900px) {
   .winter-spread { grid-template-columns:1.025fr 1fr; column-gap:clamp(2.5rem,5vw,5rem); row-gap:1.6rem; align-content:center; padding:4.7rem 0 3rem; }
-  .winter-lights { top:43px; width:min(73%,1150px); height:clamp(85px,8vw,122px); }
+  /* Both spans meet under the fir, using the same cached image. */
+  .winter-lights { top:43px; width:calc(50% + 12px); min-width:0; height:clamp(85px,8vw,135px); }
+  .winter-lights-right { display:block; left:auto; right:0; transform:scaleX(-1); }
   .winter-cover::before { left:-2.25rem; bottom:-1.6rem; }
   .winter-cover::after { right:-2rem; bottom:-1.5rem; }
   .winter-sprig { top:74px; left:50%; right:auto; width:clamp(15.5rem,29vw,25rem); transform:translateX(-87%); }
