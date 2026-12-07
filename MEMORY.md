@@ -1,5 +1,16 @@
 # MEMORY.md
 
+## 07.12.2026 — уточнение новогоднего оформления
+
+- По обратной связи владельца условные CSS-шарики заменены реалистичной еловой композицией на прозрачном фоне. Белый фон, основное фото, плитка статистики, калькулятор и контакты не изменены. Дополнительный WebP — около 78 КиБ; проверено на десктопе и при ширине 390 px.
+- Декор: `public/images/holiday-fir-ornament.webp`, встроенный ImageGen.
+
+<details><summary>Промпт декора</summary>
+
+Use case: photorealistic-natural. Asset type: transparent layered Christmas corner ornament for an editorial premium cleaning website with white background and a warm apartment hero photo. Create only one isolated real alpine fir spray, a beautifully asymmetric tapered natural branch with visible needles, a small folded champagne velvet ribbon, one handmade smoked emerald ribbed glass bauble and one petite aged-brass faceted star suspended on fine dark gold threads. Styled as an understated premium interior design magazine still life, finely detailed near macro photography with soft warm daylight, elegant real materials, subtle reflections, no fake snow or glitter. Landscape composition about 2:1, extends from upper right toward left, strongest part along upper-right edge, feathered spruce tips tapering left, the glass drops to the lower-right. Fully visible objects and tidy soft-alpha edges, compact ornament for use beside heading lettering. Truly transparent background all around and between twigs. No ground, text, logo, frames, tinsel, multiple compositions, backplate, boxes, bokeh, or shadows outside objects. The reference collage is seasonal mood only, not a literal arrangement.
+
+</details>
+
 ## 07.12.2026 — chisto26.ru и новогодний первый экран
 
 - Новый домен Ставрополя: `chisto26.ru`, существующий репозиторий `vershina026`, публикация GitHub Pages. Публичный DNS: четыре A GitHub Pages, `www` CNAME на GitHub Pages. Старые записи ниже исторические.
