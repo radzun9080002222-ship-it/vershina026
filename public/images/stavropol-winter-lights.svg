@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="94" viewBox="0 0 1000 94" fill="none">
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#ffe4a0" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffc262" stop-opacity="0"/>
+    </radialGradient>
+    <g id="light">
+      <circle cy="8" r="13" fill="url(#glow)"/>
+      <path d="M-1.6-1h3.2v4h-3.2z" fill="#b68e59"/>
+      <ellipse cy="6" rx="3" ry="3.8" fill="#fffdf3"/>
+    </g>
+  </defs>
+  <path d="M-20 8C53 90 112 6 181 7c64 0 87 42 160 38 60-3 100-30 170-20 58 8 115 19 186-6s131 26 194 24c51-2 89-28 129-47" stroke="#ad8052" stroke-width="1" stroke-opacity=".58"/>
+  <g>
+    <use href="#light" x="15" y="35" transform="rotate(13 15 35)"/>
+    <use href="#light" x="54" y="43"/>
+    <use href="#light" x="96" y="31" transform="rotate(-19 96 31)"/>
+    <use href="#light" x="139" y="14"/>
+    <use href="#light" x="181" y="7" transform="rotate(-9 181 7)"/>
+    <use href="#light" x="225" y="16" transform="rotate(23 225 16)"/>
+    <use href="#light" x="265" y="32"/>
+    <use href="#light" x="307" y="43"/>
+    <use href="#light" x="355" y="44" transform="rotate(-19 355 44)"/>
+    <use href="#light" x="401" y="35"/>
+    <use href="#light" x="444" y="26"/>
+    <use href="#light" x="488" y="23"/>
+    <use href="#light" x="533" y="28"/>
+    <use href="#light" x="580" y="34"/>
+    <use href="#light" x="626" y="34"/>
+    <use href="#light" x="671" y="26"/>
+    <use href="#light" x="716" y="14"/>
+    <use href="#light" x="763" y="15"/>
+    <use href="#light" x="810" y="29"/>
+    <use href="#light" x="857" y="40"/>
+    <use href="#light" x="902" y="42" transform="rotate(-12 902 42)"/>
+    <use href="#light" x="947" y="30"/>
+    <use href="#light" x="989" y="10"/>
+  </g>
+</svg>
