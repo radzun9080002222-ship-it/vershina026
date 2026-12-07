@@ -2,9 +2,40 @@
 @tailwind components;
 @tailwind utilities;
 
-.new-year-frame {
-  border-radius: 1.5rem;
-  outline: 1px solid #c6a36355;
+.winter-cover { color: #213e36; overflow: hidden; }
+.winter-folio, .winter-rubric, .winter-postcard figcaption {
+  font-size: .68rem; font-weight: 600; letter-spacing: .13em; text-transform: uppercase;
+}
+.winter-folio {
+  display:flex; justify-content:space-between; gap:1rem; align-items:center;
+  border-bottom:1px solid #d8cebb; padding:1.25rem 0 .7rem; color:#625a4d;
+}
+.winter-spread { display:grid; gap:2rem; padding:2rem 0 3rem; }
+.winter-rubric { display:flex; align-items:center; gap:.65rem; color:#725c37; letter-spacing:.09em; }
+.winter-rubric span { font-size:1.35rem; line-height:1; }
+.winter-title, .winter-closing-title { font-family:Georgia,"Times New Roman",serif; font-weight:400; }
+.winter-story { container-type:inline-size; }
+.winter-title { margin:1.1rem 0; font-size:clamp(2rem,15cqw,5.25rem); line-height:1.01; letter-spacing:-.055em; }
+.winter-title em { white-space:nowrap; }
+.winter-title em, .winter-closing-title em { color:#126651; font-weight:normal; }
+.winter-intro { max-width:25rem; color:#46544e; line-height:1.65; }
+.winter-calc { font-weight:600; font-size:.86rem; color:#11644f; border-bottom:1px solid #acbdad; padding:.25rem 0; }
+.winter-postcard { min-width:0; margin: .5rem 0 0; }
+.winter-print { position:relative; padding:.48rem; background:#fffdfa; border:1px solid #d7ccb5; box-shadow:0 12px 32px #42372012; }
+.winter-photo { display:block; width:100%; height:auto; aspect-ratio:1.24; object-fit:cover; object-position:50% 56%; }
+.winter-sprig { pointer-events:none; position:absolute; width:45%; max-width:15rem; height:auto; right:-.8rem; top:-1.35rem; }
+.winter-postcard figcaption { margin-top:2.3rem; text-align:right; color:#685e50; font-size:.62rem; }
+.winter-postcard figcaption span { padding:0 .45rem; color:#ab8a54; }
+.winter-details { display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid #d8cebb; padding-top:.9rem; gap:1rem; }
+.winter-details dt { font:normal 1.75rem Georgia,serif; }
+.winter-details dd { margin-top:.2rem; color:#506057; font-size:.72rem; }
+@media(min-width:900px) {
+  .winter-spread { grid-template-columns:1fr 1fr; column-gap:clamp(2.5rem,5vw,5rem); row-gap:2rem; align-content:center; padding:3.3rem 0 3.5rem; }
+  .winter-story { align-self:end; }
+  .winter-details { align-self:start; }
+  .winter-postcard { grid-column:2; grid-row:1 / 3; align-self:center; margin:0; }
+  .winter-photo { aspect-ratio:.96; }
+  .winter-sprig { right:-1.65rem; top:-2.05rem; }
 }
 
 @layer base {
