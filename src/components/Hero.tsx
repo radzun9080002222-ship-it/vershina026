@@ -1,13 +1,17 @@
 import { Phone, TreePine } from "lucide-react";
 import { PHONE_HREF } from "../data";
+import { isNewYearTheme } from "../siteTheme";
 import Messengers from "./Messengers";
 import MonthlyCleaningBadge from "./MonthlyCleaningBadge";
+import StandardHero from "./StandardHero";
 
 const LIGHTS_SRC = "/images/stavropol-festive-lights.webp";
 
 export default function Hero() {
+  if (!isNewYearTheme) return <StandardHero />;
+
   return (
-    <section id="top" className="winter-cover pt-[72px]">
+    <section id="top" data-site-theme="newyear-v2" className="winter-cover pt-[72px]">
       <img className="winter-lights" src={LIGHTS_SRC} alt="" width={1080} height={178} decoding="async" />
       <img className="winter-lights winter-lights-right" src={LIGHTS_SRC} alt="" width={1080} height={178} decoding="async" />
       <img className="winter-sprig" src="/images/stavropol-festive-sprig.webp" alt="" width={600} height={334} decoding="async" />

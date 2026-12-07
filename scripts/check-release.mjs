@@ -20,6 +20,14 @@ assert.ok(calc.includes('min={25}'));
 assert.ok(calc.includes('const [area, setArea] = useState(25)'), 'Calculator must start at minimum 25 m²');
 assert.ok(calc.includes('calculateVisit(rate && area > 0 ? [rate * area] : [])'));
 const html = readFileSync('dist/index.html', 'utf8');
+const { theme } = JSON.parse(readFileSync('site-theme.json', 'utf8'));
+assert.ok(['standard-v1', 'newyear-v2'].includes(theme), 'Unknown site theme');
+assert.deepEqual([...html.matchAll(/data-site-theme="([^"]+)"/g)].map(([, value]) => value), [theme], 'Exactly one selected theme must be prerendered');
+const winter = theme === 'newyear-v2';
+assert.equal(html.includes('winter-lights-right'), winter, 'Seasonal lights must match the selected theme');
+assert.equal(html.includes('Пусть дома пахнет'), winter, 'Closing section must match the selected theme');
+assert.ok(html.includes(winter ? '/images/stavropol-festive-living-room-1120.webp' : '/images/hero-stavropol.webp'), 'Missing hero photo for the selected theme');
+assert.ok(!existsSync('dist/site-theme.json'), 'Theme configuration must not be published as a site control');
 const metrika = readFileSync('dist/metrika.js', 'utf8');
 assert.ok(metrika.includes('var id = 114930930;'), 'Wrong city counter for chisto26.ru');
 for (const goal of ['click_phone','click_max','click_telegram','click_whatsapp','calc_interaction']) assert.ok(metrika.includes(goal), 'Missing goal event '+goal);
@@ -42,4 +50,4 @@ for (const name of ['robots.txt', 'sitemap.xml', 'privacy.html']) {
   assert.ok(!/vershina-36|Воронеж/.test(text));
 }
 for (const match of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) JSON.parse(match[1]);
-console.log('Ставрополь release check: SEO, assets, prices, minima and calculator formula OK.');
+console.log(`Ставрополь release check: ${theme}, SEO, assets, prices, minima and calculator formula OK.`);
