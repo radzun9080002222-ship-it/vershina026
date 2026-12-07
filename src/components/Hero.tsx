@@ -3,10 +3,13 @@ import { PHONE_HREF } from "../data";
 import Messengers from "./Messengers";
 import MonthlyCleaningBadge from "./MonthlyCleaningBadge";
 
+const LIGHTS_SRC = "/images/stavropol-festive-lights.webp";
+
 export default function Hero() {
   return (
     <section id="top" className="winter-cover pt-[72px]">
-      <img className="winter-lights" src="/images/stavropol-festive-lights.webp" alt="" width={1080} height={178} decoding="async" />
+      <img className="winter-lights" src={LIGHTS_SRC} alt="" width={1080} height={178} decoding="async" />
+      <img className="winter-lights winter-lights-right" src={LIGHTS_SRC} alt="" width={1080} height={178} decoding="async" />
       <img className="winter-sprig" src="/images/stavropol-festive-sprig.webp" alt="" width={600} height={334} decoding="async" />
       <div className="container-x winter-container">
         <div className="winter-spread">
