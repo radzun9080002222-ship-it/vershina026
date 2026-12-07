@@ -9,9 +9,16 @@
     radial-gradient(ellipse at 85% 100%, #f6e1ca, transparent 48%), #fcf8f2;
 }
 .winter-cover .winter-container { position:relative; max-width:1440px; }
-.winter-lights { position:absolute; top:54px; left:0; width:100%; min-width:720px; height:auto; z-index:-1; pointer-events:none; }
+.winter-lights { position:absolute; top:49px; left:0; width:74%; min-width:570px; height:76px; z-index:-1; pointer-events:none; }
+.winter-cover::before, .winter-cover::after {
+  content:""; position:absolute; z-index:1; pointer-events:none;
+  background:url("/images/stavropol-festive-corner.webp") right bottom / contain no-repeat;
+  aspect-ratio:2 / 1;
+}
+.winter-cover::before { left:-1.7rem; bottom:-.85rem; width:clamp(8rem,17vw,14rem); opacity:.74; transform:scaleX(-1); }
+.winter-cover::after { right:-1.5rem; bottom:-.85rem; width:clamp(10rem,25vw,22rem); }
 .winter-sprig { position:absolute; pointer-events:none; z-index:-1; top:76px; right:-2rem; width:11rem; height:auto; }
-.winter-spread { display:grid; gap:1.5rem; padding:4rem 0 2.5rem; }
+.winter-spread { display:grid; gap:1.5rem; padding:4rem 0 3.75rem; }
 .winter-brand { color:#096248; font-size:.78rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; }
 .winter-brand::after { content:""; display:block; width:2.4rem; height:1px; background:#ab854b; margin:.6rem 0; }
 .winter-rubric { display:flex; align-items:center; gap:.5rem; color:#654715; font-size:.9rem; font-weight:600; }
@@ -22,21 +29,22 @@
 .winter-title { margin:1.05rem 0; font-size:clamp(3.2rem,19cqw,7.3rem); font-weight:700; line-height:.9; letter-spacing:-.067em; }
 .winter-title span { color:#096248; }
 .winter-title em { display:block; margin-top:.15em; color:#096248; font:600 .61em/.98 Caveat,Georgia,serif; letter-spacing:0; white-space:nowrap; }
-.winter-note { max-width:32rem; padding:.55rem .85rem; background:linear-gradient(100deg,#f3d9a3b8,#f9e9c5e0 84%,#f9e9c533); border-left:2px solid #ad7940; color:#614311; font-size:.875rem; font-weight:650; line-height:1.4; }
 .winter-intro { margin-top:1rem; max-width:32rem; color:#424846; line-height:1.55; }
 .winter-intro strong { display:block; margin-bottom:.2em; color:#1b2221; font-size:1.12em; }
 .winter-calc { font-weight:600; font-size:.86rem; color:#11644f; border-bottom:1px solid #acbdad; padding:.25rem 0; }
 .winter-postcard { min-width:0; margin:.35rem 0 0; }
 .winter-print { position:relative; border-radius:1.5rem; box-shadow:0 20px 46px #8154242b; }
 .winter-photo { display:block; width:100%; height:auto; aspect-ratio:1; object-fit:cover; object-position:50% 57%; border-radius:inherit; }
-.winter-postcard figcaption { margin-top:1.85rem; text-align:right; color:#685e50; font-size:.62rem; font-weight:600; letter-spacing:.13em; text-transform:uppercase; }
+.winter-postcard figcaption { margin-top:1.85rem; text-align:center; color:#685e50; font-size:.62rem; font-weight:600; letter-spacing:.13em; text-transform:uppercase; }
 .winter-postcard figcaption span { padding:0 .45rem; color:#ab8a54; }
 .winter-details { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid #d8cebb; padding-top:.85rem; gap:.6rem; }
 .winter-details dt { font-size:1.55rem; font-weight:700; }
 .winter-details dd { margin-top:.2rem; color:#506057; font-size:.72rem; }
 @media(min-width:900px) {
   .winter-spread { grid-template-columns:1.025fr 1fr; column-gap:clamp(2.5rem,5vw,5rem); row-gap:1.6rem; align-content:center; padding:4.7rem 0 3rem; }
-  .winter-lights { top:49px; }
+  .winter-lights { top:43px; width:min(73%,1150px); height:clamp(85px,8vw,122px); }
+  .winter-cover::before { left:-2.25rem; bottom:-1.6rem; }
+  .winter-cover::after { right:-2rem; bottom:-1.5rem; }
   .winter-sprig { top:74px; left:50%; right:auto; width:clamp(15.5rem,29vw,25rem); transform:translateX(-87%); }
   .winter-story { align-self:end; }
   .winter-details { align-self:start; }

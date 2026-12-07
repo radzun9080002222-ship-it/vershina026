@@ -6,7 +6,7 @@ import MonthlyCleaningBadge from "./MonthlyCleaningBadge";
 export default function Hero() {
   return (
     <section id="top" className="winter-cover pt-[72px]">
-      <img className="winter-lights" src="/images/stavropol-winter-lights.svg" alt="" width={1000} height={94} />
+      <img className="winter-lights" src="/images/stavropol-festive-lights.webp" alt="" width={1080} height={178} decoding="async" />
       <img className="winter-sprig" src="/images/stavropol-festive-sprig.webp" alt="" width={600} height={334} decoding="async" />
       <div className="container-x winter-container">
         <div className="winter-spread">
@@ -14,7 +14,6 @@ export default function Hero() {
             <p className="winter-brand">Вершина</p>
             <p className="winter-rubric">Уборка к Новому году <TreePine size={22} aria-hidden="true" /></p>
             <h1 className="winter-title">Чисто<span>.</span><br /><em>в Ставрополе</em></h1>
-            <p className="winter-note">К праздникам — чистота, уют и готовый дом к встрече гостей!</p>
             <p className="winter-intro"><strong>Праздник — вам. Уборка — нам.</strong> Подготовим квартиру к Новому году, чтобы у вас осталось больше времени на близких.</p>
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
               <a href={PHONE_HREF} className="btn-primary">Позвонить <Phone size={16} aria-hidden="true" /></a>
