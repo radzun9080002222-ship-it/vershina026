@@ -20,7 +20,24 @@ export default function Hero() {
           <div className="winter-story">
             <p className="winter-brand">Вершина</p>
             <p className="winter-rubric">Уборка к Новому году <TreePine size={22} aria-hidden="true" /></p>
-            <h1 className="winter-title">Чисто<span>.</span><br /><em>в Ставрополе</em></h1>
+            <h1 className="winter-title">
+              Чисто<span className="sr-only">.</span>
+              <svg className="winter-bauble" viewBox="0 12 32 32" aria-hidden="true" focusable="false">
+                <defs>
+                  <radialGradient id="hero-bauble-green" cx="33%" cy="27%" r="78%">
+                    <stop stopColor="#438b75" />
+                    <stop offset=".46" stopColor="#096248" />
+                    <stop offset=".78" stopColor="#096248" />
+                    <stop offset="1" stopColor="#043b2d" />
+                  </radialGradient>
+                </defs>
+                <circle cx="16" cy="28.5" r="14.75" fill="url(#hero-bauble-green)" />
+                <circle cx="16" cy="6.75" r="2.65" fill="none" stroke="#926b32" strokeWidth="1.7" />
+                <rect x="11.5" y="9" width="9" height="5.1" rx="1" fill="#ab854b" />
+                <path d="M14 10.1v2.55m4-2.55v2.55" stroke="#e7cb8f" strokeWidth=".9" />
+              </svg>
+              <br /><em>в Ставрополе</em>
+            </h1>
             <p className="winter-intro"><strong>Праздник — вам. Уборка — нам.</strong> Подготовим квартиру к Новому году, чтобы у вас осталось больше времени на близких.</p>
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
               <a href={PHONE_HREF} className="btn-primary">Позвонить <Phone size={16} aria-hidden="true" /></a>

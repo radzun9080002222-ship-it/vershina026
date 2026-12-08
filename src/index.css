@@ -28,7 +28,7 @@
 .winter-closing-title em { color:#126651; font-weight:normal; }
 .winter-story { container-type:inline-size; }
 .winter-title { margin:1.05rem 0; font-size:clamp(3.2rem,19cqw,7.3rem); font-weight:700; line-height:.9; letter-spacing:-.067em; }
-.winter-title span { color:#096248; }
+.winter-bauble { display:inline-block; width:.225em; height:.225em; margin-inline-start:.018em; overflow:visible; vertical-align:baseline; }
 .winter-title em { display:block; margin-top:.15em; color:#096248; font:600 .61em/.98 Caveat,Georgia,serif; letter-spacing:0; white-space:nowrap; }
 .winter-intro { margin-top:1rem; max-width:32rem; color:#424846; line-height:1.55; }
 .winter-intro strong { display:block; margin-bottom:.2em; color:#1b2221; font-size:1.12em; }
