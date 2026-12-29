@@ -29,9 +29,9 @@ assert.equal(html.includes('Пусть дома пахнет'), winter, 'Closing
 assert.ok(html.includes(winter ? '/images/stavropol-festive-living-room-1120.webp' : '/images/hero-stavropol.webp'), 'Missing hero photo for the selected theme');
 assert.ok(!existsSync('dist/site-theme.json'), 'Theme configuration must not be published as a site control');
 const metrika = readFileSync('dist/metrika.js', 'utf8');
-assert.ok(metrika.includes('var id = 114930930;'), 'Wrong city counter for chisto26.ru');
+assert.ok(metrika.includes('var id = 116319135;'), 'Wrong city counter for chisto026.ru');
 for (const goal of ['click_phone','click_max','click_telegram','click_whatsapp','calc_interaction']) assert.ok(metrika.includes(goal), 'Missing goal event '+goal);
-assert.ok(html.includes('https://chisto26.ru/'));
+assert.ok(html.includes('https://chisto026.ru/'));
 assert.ok(html.includes('Ставрополе'));
 assert.ok(!/Воронеж|Балаших|Сочи|vershina-36|112470058/.test(html));
 for (const match of html.matchAll(/(?:src|href)=["']([^"']+)["']/g)) {
@@ -43,10 +43,10 @@ for (const match of html.matchAll(/(?:src|href)=["']([^"']+)["']/g)) {
 for (const file of ['CNAME', 'favicon.ico', 'robots.txt', 'sitemap.xml', 'privacy.html', 'site.webmanifest', 'images/og-stavropol.png']) {
   assert.ok(existsSync(`dist/${file}`), `Missing file ${file}`);
 }
-assert.equal(readFileSync('dist/CNAME', 'utf8').trim(), 'chisto26.ru');
+assert.equal(readFileSync('dist/CNAME', 'utf8').trim(), 'chisto026.ru');
 for (const name of ['robots.txt', 'sitemap.xml', 'privacy.html']) {
   const text = readFileSync(`dist/${name}`, 'utf8');
-  assert.ok(text.includes('chisto26.ru'));
+  assert.ok(text.includes('chisto026.ru'));
   assert.ok(!/vershina-36|Воронеж/.test(text));
 }
 for (const match of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) JSON.parse(match[1]);

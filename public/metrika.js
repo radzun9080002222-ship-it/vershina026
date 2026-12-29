@@ -1,5 +1,5 @@
 (function () {
-  var id = 114930930; // Dedicated counter for chisto26.ru.
+  var id = 116319135; // Dedicated counter for chisto026.ru.
   if (!id) return;
   window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); };
   window.ym.l = Date.now();
