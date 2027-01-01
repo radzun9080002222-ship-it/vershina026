@@ -27,7 +27,7 @@ const newYear = theme === 'newyear-v2';
 const winter = theme === 'winter-v3';
 assert.equal(html.includes('winter-lights-right'), newYear, 'Seasonal lights must match the selected theme');
 assert.equal(html.includes('Пусть дома пахнет'), newYear, 'Closing section must match the selected theme');
-assert.ok(html.includes(newYear || winter ? '/images/stavropol-festive-living-room-1120.webp' : '/images/hero-stavropol.webp'), 'Missing hero photo for the selected theme');
+assert.ok(html.includes(winter ? '/images/winter-stavropol-1120.webp' : newYear ? '/images/stavropol-festive-living-room-1120.webp' : '/images/hero-stavropol.webp'), 'Missing hero photo for the selected theme');
 assert.equal(html.includes('snow-layout'), winter, 'Winter layout must match the selected theme');
 assert.equal(html.includes('data-winter-closing'), winter, 'Winter closing must match the selected theme');
 if (winter) {
@@ -38,7 +38,7 @@ if (winter) {
     assert.ok(existsSync('dist/images/' + asset + '.webp'), 'Missing ' + asset);
   }
   for (const width of [560, 840, 1120]) {
-    const path = '/images/stavropol-festive-living-room-' + width + '.webp';
+    const path = '/images/winter-stavropol-' + width + '.webp';
     assert.ok(html.includes(path) && existsSync('dist' + path), 'Missing ' + path);
   }
 }
