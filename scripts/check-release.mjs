@@ -21,12 +21,27 @@ assert.ok(calc.includes('const [area, setArea] = useState(25)'), 'Calculator mus
 assert.ok(calc.includes('calculateVisit(rate && area > 0 ? [rate * area] : [])'));
 const html = readFileSync('dist/index.html', 'utf8');
 const { theme } = JSON.parse(readFileSync('site-theme.json', 'utf8'));
-assert.ok(['standard-v1', 'newyear-v2'].includes(theme), 'Unknown site theme');
+assert.ok(['standard-v1', 'newyear-v2', 'winter-v3'].includes(theme), 'Unknown site theme');
 assert.deepEqual([...html.matchAll(/data-site-theme="([^"]+)"/g)].map(([, value]) => value), [theme], 'Exactly one selected theme must be prerendered');
-const winter = theme === 'newyear-v2';
-assert.equal(html.includes('winter-lights-right'), winter, 'Seasonal lights must match the selected theme');
-assert.equal(html.includes('Пусть дома пахнет'), winter, 'Closing section must match the selected theme');
-assert.ok(html.includes(winter ? '/images/stavropol-festive-living-room-1120.webp' : '/images/hero-stavropol.webp'), 'Missing hero photo for the selected theme');
+const newYear = theme === 'newyear-v2';
+const winter = theme === 'winter-v3';
+assert.equal(html.includes('winter-lights-right'), newYear, 'Seasonal lights must match the selected theme');
+assert.equal(html.includes('Пусть дома пахнет'), newYear, 'Closing section must match the selected theme');
+assert.ok(html.includes(newYear || winter ? '/images/stavropol-festive-living-room-1120.webp' : '/images/hero-stavropol.webp'), 'Missing hero photo for the selected theme');
+assert.equal(html.includes('snow-layout'), winter, 'Winter layout must match the selected theme');
+assert.equal(html.includes('data-winter-closing'), winter, 'Winter closing must match the selected theme');
+if (winter) {
+  assert.equal((html.match(/data-monthly-cleaning-badge/g) ?? []).length, 1, 'Expected one live area badge');
+  assert.ok(html.includes('Чисто. в Ставрополе') && html.includes('Тифлисские ворота'), 'Missing Stavropol title or landmark');
+  assert.ok(!/к новому году|Керч|Митридат/i.test(html), 'Stale seasonal or city copy');
+  for (const asset of ['winter-bough', 'winter-frost', 'winter-snow']) {
+    assert.ok(existsSync('dist/images/' + asset + '.webp'), 'Missing ' + asset);
+  }
+  for (const width of [560, 840, 1120]) {
+    const path = '/images/stavropol-festive-living-room-' + width + '.webp';
+    assert.ok(html.includes(path) && existsSync('dist' + path), 'Missing ' + path);
+  }
+}
 assert.ok(!existsSync('dist/site-theme.json'), 'Theme configuration must not be published as a site control');
 const metrika = readFileSync('dist/metrika.js', 'utf8');
 assert.ok(metrika.includes('var id = 116319135;'), 'Wrong city counter for chisto026.ru');

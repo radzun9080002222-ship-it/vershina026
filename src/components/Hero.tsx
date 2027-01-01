@@ -1,6 +1,7 @@
 import { Phone, TreePine } from "lucide-react";
 import { PHONE_HREF } from "../data";
-import { isNewYearTheme } from "../siteTheme";
+import WinterHero from "./WinterHero";
+import { isNewYearTheme, isWinterTheme } from "../siteTheme";
 import Messengers from "./Messengers";
 import MonthlyCleaningBadge from "./MonthlyCleaningBadge";
 import StandardHero from "./StandardHero";
@@ -8,6 +9,7 @@ import StandardHero from "./StandardHero";
 const LIGHTS_SRC = "/images/stavropol-festive-lights.webp";
 
 export default function Hero() {
+  if (isWinterTheme) return <WinterHero />;
   if (!isNewYearTheme) return <StandardHero />;
 
   return (
